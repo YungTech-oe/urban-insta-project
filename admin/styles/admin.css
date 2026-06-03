@@ -1,0 +1,120 @@
+/* body  */
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* form */
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* form fields */
+textarea,
+input,
+button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+  background: #1e1e1e;
+  color: white;
+}
+
+input[type="file"] {
+  background: #1e1e1e;
+  color: #aaa;
+  cursor: pointer;
+}
+
+button {
+  background: #ff4d6d;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #ff1e3c;
+}
+
+.file-hint {
+  font-size: 12px;
+  color: #888;
+  margin-top: -8px;
+}
+
+#previewContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.preview-item {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #1e1e1e;
+  border: 1px solid #333;
+}
+
+.preview-item img,
+.preview-item video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.preview-item .file-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  font-size: 9px;
+  color: #ccc;
+  padding: 3px 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.message {
+  text-align: center;
+  max-width: 400px;
+  margin: 0 auto 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.message.success {
+  color: #4caf50;
+  background: rgba(0, 255, 0, 0.08);
+}
+
+.message.error {
+  color: rgba(255, 0, 0, 0.8);
+  background: rgba(255, 0, 0, 0.08);
+}

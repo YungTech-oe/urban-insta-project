@@ -1,0 +1,89 @@
+.booking-card {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #1a1a2e;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  padding: 2rem;
+}
+
+.booking-card .card-icon {
+  font-size: 2.5rem;
+  color: #0d6efd;
+  margin-bottom: 0.5rem;
+}
+
+/* Guest counter */
+.guest-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #444;
+  background: #2c2c3e;
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.guest-btn:hover {
+  background: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* Date summary pill */
+#dateSummary {
+  display: none;
+  margin-top: 0.6rem;
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  background: #0d6efd22;
+  border: 1px solid #0d6efd55;
+  color: #7eb8ff;
+  font-size: 0.82rem;
+}
+
+/* Flatpickr dark theme overrides */
+.flatpickr-calendar {
+  background: #1a1a2e !important;
+  border: 1px solid #333 !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5) !important;
+}
+.flatpickr-day {
+  color: #ccc !important;
+}
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange {
+  background: #0d6efd !important;
+  border-color: #0d6efd !important;
+  color: #fff !important;
+}
+.flatpickr-day.inRange {
+  background: #0d6efd33 !important;
+  border-color: transparent !important;
+  color: #7eb8ff !important;
+}
+.flatpickr-day.flatpickr-disabled {
+  background: #3a1a1a !important;
+  color: #d9534f88 !important;
+  text-decoration: line-through;
+}
+.flatpickr-months .flatpickr-month,
+.flatpickr-weekdays,
+span.flatpickr-weekday {
+  background: #1a1a2e !important;
+  color: #aaa !important;
+}
+.flatpickr-current-month input.cur-year,
+.flatpickr-current-month .flatpickr-monthDropdown-months {
+  color: #fff !important;
+  background: transparent !important;
+}
+.flatpickr-day:hover:not(.flatpickr-disabled) {
+  background: #0d6efd55 !important;
+  color: #fff !important;
+}
+.flatpickr-day.today:not(.selected) {
+  border-color: #0d6efd !important;
+  color: #7eb8ff !important;
+}
